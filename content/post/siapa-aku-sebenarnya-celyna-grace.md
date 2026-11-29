@@ -11,10 +11,8 @@ categories:
 
 <div class="youtube-player" data-id="zKT2e-d3J-w"></div>
 
-Perjalanan cinta  
-kita ini  
-Yang tiada ujungnya  
-Sadarkah  
+Perjalanan cinta kita ini  
+Yang tiada ujungnya sadarkah  
 Tiada suara terdengar  
 Tentang kepastian darimu  
 Untuk aku
@@ -22,49 +20,36 @@ Untuk aku
 Kau dan aku terus bersama  
 Seakan kita memang satu  
 Kau suguhkan nyaman luar biasa  
-selama ini
+Selama ini
 
-Jelaskan padaku  
-Tentang rasamu  
-Karena ku tak mau  
-terus engkau g4ntvng  
-Lelah ku menunggu  
-dan terus menunggu  
+Jelaskan padaku tentang rasamu  
+Karna ku tak mau terus engkau gantung  
+Lelah ku menunggu dan terus menunggu  
 Ungkapan hatimu
 
-Kalau memang tak mau  
-bicara padaku  
-Kalau memang tak mampu  
-jelaskan padaku  
-Takut ku telah larut  
-dalam pelukanmu  
-Kau malah menjauh  
-dariku
+Kalau memang tak mau bicara padaku  
+Kalau memang tak mampu jelaskan padaku  
+Takut ku telah larut dalam pelukanmu  
+Kau malah menjauh dariku
 
-Oh siapa ku sebenarnya  
+Siapa ku sebenarnya?  
 Bertanya pada gelap malam  
 Ku masih ingin di sini  
 Tapi terlihat tak mungkin  
-Hatiku berjuang sendiri  
+Hati ku berjuang sendiri  
 Sungguh tak mungkin
 
-Jelaskan padaku  
-Tentang rasamu  
-Karena ku tak mau  
-terus engkau g4ntvng  
-Lelah ku menunggu  
-dan terus menunggu  
-Ungkapan hatimu  
-Jelaskan padaku  
-Tentang rasamu  
-Karena ku tak mau  
-terus engkau gantung  
-Lelah ku menunggu
+Jelaskan padaku tentang rasamu  
+Karna ku tak mau terus engkau gantung  
+Lelah ku menunggu dan terus menunggu  
+Ungkapan hatimu
 
-Kalau memang tak mau  
-bicara padaku  
-Kalau memang tak mampu  
-jelaskan padaku  
+Jelaskan padaku tentang rasamu  
+Karna ku tak mau terus engkau gantung  
+Lelah ku menunggu dan terus menunggu  
+Ungkapan hatimu
+
+Kalau memang tak mau bicara padaku  
+Kalau memang tak mampu jelaskan padaku  
 Takut ku telah larut dalam pelukanmu  
-Kau malah menjauh  
-dariku
+Kau malah menjauh dariku
