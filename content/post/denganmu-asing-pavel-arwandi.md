@@ -3,7 +3,7 @@ author: Katrok
 title: "Denganmu Asing - Pavel Arwandi"
 date: 2026-12-02T20:54:00Z
 slug: denganmu-asing-pavel-arwandi
-featured: true
+featured: false
 draft: false
 categories: 
   - "Indo"

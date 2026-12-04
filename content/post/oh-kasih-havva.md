@@ -3,7 +3,7 @@ author: Katrok
 title: "Oh Kasih - HAVVA"
 date: 2026-12-02T20:57:00Z
 slug: oh-kasih-havva
-featured: true
+featured: false
 draft: false
 categories: 
   - "Indo"
