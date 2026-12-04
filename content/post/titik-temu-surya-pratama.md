@@ -3,7 +3,7 @@ author: Katrok
 title: "Titik Temu - Surya Pratama"
 date: 2026-12-02T21:00:00Z
 slug: titik-temu-surya-pratama
-featured: false
+featured: true
 draft: false
 categories: 
   - "Indo"
