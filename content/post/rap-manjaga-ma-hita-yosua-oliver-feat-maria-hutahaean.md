@@ -9,46 +9,45 @@ categories:
   - "Batak"
 ---
 
-Sonang do rohakki ito  
-Dukkon hutanda ho  
+Sonang do rohakki ito dukkon hutanda ho  
 Mago nasa arsak na di roha  
-Rohakku pe ito  
-Maccai sonang do rappokko  
-Alani haburjuonmi
+Rohakku pe ito maccai sonang do raphon ho  
+Alani haburjuommi
 
-Dang targabusi au ito  
-Holong ni rohakki  
+Dang targabusi au ito holong ni rohakki  
 Holan na sai tu ho nama rohakku  
-Au pe ito  
-Nungnga marmutik holokki  
-Naeng ma nian toktong di labbung mi
+Au pe ito nungnga marmutik holongki  
+Naeng ma nian tong-tong di labbungmi
 
-Tapasadama rohatta  
+Tapasada ma rohatta  
 Tapadomu ma holongta  
-Rap ma hita mandalani ngolu on  
-Manang aha pe namasa  
+Rap ma hita mandalani ngolu on
+
+Manang aha pe na masa  
 Unang muba be holongta  
-Marsianjuan ma hita nadua  
+Marsianjuan ma hita na dua
+
 Hot ma baen holongta  
 Saleleng ni ngolutta  
-Rap manjagama hita nadua
+Rap manjaga ma hita na dua
 
-Dang targabusi au ito  
-Holong ni rohakki  
+Dang targabusi au ito holong ni rohakki  
 Holan na sai tu ho nama rohakku  
-Au pe ito  
-Nungnga marmutik holokki  
-Naeng ma nian toktong di labbung mi  
-Tapasadama rohatta  
+Au pe ito nungnga marmutik holongki  
+Naeng ma nian tong-tong di labbungmi
+
+Tapasada ma rohatta  
 Tapadomu ma holongta  
-Rap ma hita mandalani ngolu on  
-Manang aha pe namasa  
+Rap ma hita mandalani ngolu on
+
+Manang aha pe na masa  
 Unang muba be holongta  
-Marsianjuan ma hita nadua  
-Hot ma baen holongta  
-Saleleng ni ngolutta  
-Rap manjagama hita nadua
+Marsianjuan ma hita na dua
 
 Hot ma baen holongta  
 Saleleng ni ngolutta  
-Rap manjagama hita nadua
+Rap manjaga ma hita na dua
+
+Hot ma baen holongta  
+Saleleng ni ngolutta  
+Rap manjaga ma hita na dua
