@@ -3,7 +3,7 @@ author: Katrok
 title: "Tangih Manjadi Kawan - Eja S.M"
 date: 2026-12-07T13:44:00Z
 slug: tangih-manjadi-kawan-eja-sm
-featured: false
+featured: true
 draft: false
 categories: 
   - "Minang"

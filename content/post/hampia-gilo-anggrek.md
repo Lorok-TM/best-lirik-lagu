@@ -3,7 +3,7 @@ author: Katrok
 title: "Hampia Gilo - Anggrek"
 date: 2026-12-07T13:41:00Z
 slug: hampia-gilo-anggrek
-featured: false
+featured: true
 draft: false
 categories: 
   - "Minang"

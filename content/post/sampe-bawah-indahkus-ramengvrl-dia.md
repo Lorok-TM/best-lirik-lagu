@@ -3,7 +3,7 @@ author: Katrok
 title: "Sampe Bawah - Indahkus, Ramengvrl, Dia"
 date: 2026-12-07T13:31:00Z
 slug: sampe-bawah-indahkus-ramengvrl-dia
-featured: false
+featured: true
 draft: false
 categories: 
   - "Indo"
