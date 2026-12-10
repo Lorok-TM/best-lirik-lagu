@@ -3,7 +3,7 @@ author: Katrok
 title: "Selamat Tinggal - Rizki Ridho"
 date: 2026-12-07T14:12:00Z
 slug: selamat-tinggal-rizki-ridho
-featured: true
+featured: false
 draft: false
 categories: 
   - "Indo"

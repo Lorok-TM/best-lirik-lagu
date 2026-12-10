@@ -3,7 +3,7 @@ author: Katrok
 title: "Terima Kasih Aku - NPD"
 date: 2026-12-07T13:36:00Z
 slug: terima-kasih-aku-npd
-featured: true
+featured: false
 draft: false
 categories: 
   - "Indo"
