@@ -14,10 +14,9 @@
 <ul>
 {{- range $featured_posts -}}
 <li>
-<a href="{{ .Permalink }}">
-{{- partial "get-yt-thumb.html" . -}}
-<div class="post-title">Lirik Lagu {{ .Title }}</div>
-</a>
+<div class="post-title">
+<a href="{{ .Permalink }}">Lirik Lagu {{ .Title }}</a>
+</div>
 <div class="post-info">
 {{- if .Params.categories -}}
 {{- range .Params.categories -}}<span class="label-info">{{ . }}</span> / {{ end -}}
@@ -41,10 +40,9 @@
 <ul>
 {{- range $limit_posts -}}
 <li>
-<a href="{{ .Permalink }}">
-{{- partial "get-yt-thumb.html" . -}}
-<div class="post-title">Lirik Lagu {{ .Title }}</div>
-</a>
+<div class="post-title">
+<a href="{{ .Permalink }}">Lirik Lagu {{ .Title }}</a>
+</div>
 <div class="post-info">
 {{- if .Params.categories -}}
 {{- range .Params.categories -}}<span class="label-info">{{ . }}</span> / {{ end -}}
@@ -60,10 +58,9 @@
 <ul>
 {{- range $paginator.Pages -}}
 <li>
-<a href="{{ .Permalink }}">
-{{- partial "get-yt-thumb.html" . -}}
-<div class="post-title">Lirik Lagu {{ .Title }}</div>
-</a>
+<div class="post-title">
+<a href="{{ .Permalink }}">Lirik Lagu {{ .Title }}</a>
+</div>
 <div class="post-info">
 {{- if .Params.categories -}}
 {{- range .Params.categories -}}<span class="label-info">{{ . }}</span> / {{ end -}}
