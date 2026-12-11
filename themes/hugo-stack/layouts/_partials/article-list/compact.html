@@ -1,9 +1,8 @@
 <li>
 {{- if and (eq .Type "post") -}}
-<a href="{{ .RelPermalink }}">
-{{- partial "get-yt-thumb.html" . -}}
-<div class="post-title">Lirik Lagu {{ .Title }}</div>
-</a>
+<div class="post-title">
+<a href="{{ .RelPermalink }}">Lirik Lagu {{ .Title }}</a>
+</div>
 {{- else -}}
 <div class="post-title">          
 <a href="{{ .RelPermalink }}">
