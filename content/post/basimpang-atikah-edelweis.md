@@ -3,7 +3,7 @@ author: Katrok
 title: "Basimpang - Atikah Edelweis"
 date: 2026-12-09T19:33:00Z
 slug: basimpang-atikah-edelweis
-featured: true
+featured: false
 draft: false
 categories: 
   - "Minang"

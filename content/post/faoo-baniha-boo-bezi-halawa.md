@@ -3,7 +3,7 @@ author: Katrok
 title: "Fao'ö Baniha Bö'ö - Bezi Halawa"
 date: 2026-12-09T19:38:00Z
 slug: faoo-baniha-boo-bezi-halawa
-featured: true
+featured: false
 draft: false
 categories: 
   - "Nias"

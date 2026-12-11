@@ -3,7 +3,7 @@ author: Katrok
 title: "Nopember Parsirangan - The Boy's Trio"
 date: 2026-12-09T19:44:00Z
 slug: nopember-parsirangan-the-boys-trio
-featured: true
+featured: false
 draft: false
 categories: 
   - "Batak"

@@ -3,7 +3,7 @@ author: Katrok
 title: "Na Nitehe Nama - Rianti Waruwu"
 date: 2026-12-09T19:41:00Z
 slug: na-nitehe-nama-rianti-waruwu
-featured: true
+featured: false
 draft: false
 categories: 
   - "Nias"
