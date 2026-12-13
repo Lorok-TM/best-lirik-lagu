@@ -1,27 +1,30 @@
 ---
+author: Katrok
 title: "Vanny Vabiola - Untuk Apa Lagi"
-date: 2022-12-19
+date: 2022-12-19T22:12:00Z
+slug: vanny-vabiola-untuk-apa-lagi
+featured: false
+draft: false
 categories: 
   - "Melayu"
 ---
 
-Lirik Lagu Melayu dengan judul Untuk Apa Lagi yang dinyanyikan oleh Vanny Vabiola dan diciptakan oleh Decky Ryan, Vanny Vabiola dengan irama musik Pop.
+Sampai kapan dirimu  
+Sampai kapan sayang  
+Kau berbuat begini kau berbuat begitu  
+Lukai perasaanku
 
-"_untuk apa lagi ku bertahan mendampingi dirimu sedangkan kau tak lagi sayangi diriku seperti waktu dulu_" itulah cuplikan dari lirik lagu Vanny Vabiola - Untuk Apa Lagi.
+Aku tak mengerti sayang  
+Apa yang kau inginkan  
+Atau kau sengaja sakiti hatiku  
+Agar ku membencimu
 
-Situs bestliriklagu.com tidak menyediakan chord dasar / kunci gitar / Mp3 lagu Untuk Apa Lagi ini. Halaman ini hanya menuliskan syair / liriknya saja. Berikut dibawah ini lyrics lengkapnya. Semoga lagu ini dapat menghibur anda.
+Untuk apa lagi ku bertahan  
+Mendampingi dirimu  
+Sedangkan kau tak lagi sayangi diriku  
+Seperti waktu dulu
 
-Title : Untuk Apa Lagi Artist : Vanny Vabiola Songwriter : Decky Ryan, Vanny Vabiola Category : Lagu Pop Melayu
-
-## Lirik Untuk Apa Lagi - Vanny Vabiola
-
-> Sampai kapan dirimu Sampai kapan sayang Kau berbuat begini kau berbuat begitu Lukai perasaanku
-> 
-> Aku tak mengerti sayang Apa yang kau inginkan Atau kau sengaja sakiti hatiku Agar ku membencimu
-> 
-> Untuk apa lagi ku bertahan Mendampingi dirimu Sedangkan kau tak lagi sayangi diriku Seperti waktu dulu
-> 
-> Cukup sudah sayang Sampai disi cinta kita berdua Kurela engkau pergi dari pada nanti Ku harus menderita
-
-
-Mohon maaf bila ada kesalahan dalam penulisan lirik dan lain sebagainya. Terimakasih atas kunjungan Anda yang telah membaca Lirik Lagu Vanny Vabiola - Untuk Apa Lagi. Silahkan bagikan juga ke teman anda.
+Cukup sudah sayang  
+Sampai disi cinta kita berdua  
+Kurela engkau pergi dari pada nanti  
+Ku harus menderita

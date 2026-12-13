@@ -1,4 +1,22 @@
-<meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+
+{{- with .Params.canonicalUrl -}}
+<link rel="canonical" href="{{ . }}">
+{{- else -}}
+<link rel="canonical" href="{{ .Permalink }}">
+{{- end -}}
+
+{{- if .IsHome -}}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+{{- else if and .IsPage (strings.HasSuffix .RelPermalink "/author/katrok/") -}}
+{{- else if and .IsPage (ne .Section "page") -}}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+{{- end -}}
+
+{{- if eq .Kind "404" -}}
+<meta name="robots" content="noindex, nofollow">
+{{- end -}}
 
 {{- $title := partial "data/title" . -}}
 <title>
@@ -28,12 +46,6 @@ List {{ $title }} - {{ .Site.Title }}
 
 {{- with .Params.Keywords -}}
 <meta name="keywords" content="{{ delimit . ", " }}">
-{{- end -}}
-
-{{- with .Params.canonicalUrl -}}
-<link rel="canonical" href="{{ . }}">
-{{- else -}}
-<link rel="canonical" href="{{ .Permalink }}">
 {{- end -}}
 
 {{- partial "head/custom-font.html" . -}}
