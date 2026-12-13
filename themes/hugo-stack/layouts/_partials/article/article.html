@@ -1,5 +1,5 @@
 {{- $postID := .File.UniqueID | default (md5 .Permalink) -}}
-{{- $classes := slice "post" (printf "post-%s" $postID) (printf "type-%s" .Type) "status-publish" "format-standard" "hentry" -}}
+{{- $classes := slice "post" (printf "post-%s" $postID) (printf "type-%s" .Type) "status-publish" "format-standard" -}}
 
 {{- /* Tambah class category secara dinamis */ -}}
 {{- with .Params.categories -}}
