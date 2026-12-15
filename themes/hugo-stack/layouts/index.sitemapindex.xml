@@ -1,5 +1,5 @@
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
-{{- printf "<?xml-stylesheet type=\"text/xsl\" href=\"/sitemap-style.xsl\"?>" | safeHTML }}
+{{- printf "<?xml-stylesheet type=\"text/xsl\" href=\"/sitemap-index-style.xsl\"?>" | safeHTML }}
 {{- $posts := where .Site.RegularPages "Section" "post" -}}
 {{- $perPage := 1000 -}}
 {{- $totalPosts := len $posts -}}
