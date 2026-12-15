@@ -3,7 +3,7 @@ author: Katrok
 title: "Sampai Bertemu Lagi - The Rain"
 date: 2026-12-13T17:54:00Z
 slug: sampai-bertemu-lagi-the-rain
-featured: true
+featured: false
 draft: false
 categories: 
   - "Indo"
