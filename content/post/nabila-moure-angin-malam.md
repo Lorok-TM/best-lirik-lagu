@@ -3,7 +3,7 @@ author: Katrok
 title: "Nabila Moure - Angin Malam"
 date: 2026-12-14T11:09:00Z
 slug: nabila-moure-angin-malam
-featured: true
+featured: false
 draft: false
 categories: 
   - "Minang"
