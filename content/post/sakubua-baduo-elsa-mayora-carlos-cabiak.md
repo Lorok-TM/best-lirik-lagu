@@ -3,7 +3,7 @@ author: Katrok
 title: "Sakubua Baduo - Elsa Mayora, Carlos, Cabiak"
 date: 2026-12-13T17:51:00Z
 slug: sakubua-baduo-elsa-mayora-carlos-cabiak
-featured: false
+featured: true
 draft: false
 categories: 
   - "Minang"

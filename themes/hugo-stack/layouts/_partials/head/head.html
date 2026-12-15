@@ -44,8 +44,12 @@ List {{ $title }} - {{ .Site.Title }}
 <meta name="description" {{ printf "content=\"%s\"" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }}>
 {{- end -}}
 
-{{- with .Params.Keywords -}}
-<meta name="keywords" content="{{ delimit . ", " }}">
+{{- if .IsHome -}}
+{{- else if and .IsPage (strings.HasSuffix .RelPermalink "/author/katrok/") -}}
+{{- else if and .IsPage (ne .Section "page") -}}
+{{- $cats := delimit (.Params.categories | default slice) ", " -}}
+<meta name="news_keywords" content="Lirik Lagu, {{ $title }}, Lirik, Musik{{ if $cats }}, {{ $cats }}{{ end }}">
+{{- else -}}
 {{- end -}}
 
 {{- partial "head/custom-font.html" . -}}

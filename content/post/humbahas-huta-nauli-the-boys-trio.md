@@ -10,7 +10,7 @@ categories:
 ---
 
 Sian na menek sahat tu na magodang au  
-Sai lohot do diroha huta nauli  
+Sai lohot do di roha huta nauli  
 Marragam nauli tubu sian luat i  
 Padot mula ulaon nang paradat do disi  
 Ido hamoraon ni huta i
@@ -21,13 +21,14 @@ Masihol tu dongan nang akka sisolhot i
 Sonang pakkilalaan molo sahat au tusi  
 Tung martua pangisina i
 
-Manatap sian sipinsur  
-Marlange tu bakara amang sonang nai  
-Jagal hoda doloksanggul  
-Dohot kopi ni humbang amang sodap nai  
+Manatap sian Sipinsur  
+Marlange tu Bakara amang sonang nai  
+Jagal hoda Doloksanggul  
+Dohot kopi ni Humbang amang sodap nai
+
 Sian tarabintang tu paranginan  
 Luat na bidang jala uli  
-Ai tung bahat do suansuanani  
+Ai tung bahat do suan-suanani  
 Ramos do parbue nai
 
 Satokkin pe dao nunga malungun au  
@@ -36,22 +37,32 @@ Masihol tu dongan nang akka sisolhot i
 Sonang pakkilalaan molo sahat au tusi  
 Tung martua pangisina i
 
-Manatap sian sipinsur  
-Marlange tu bakara amang sonang nai  
-Jagal hoda doloksanggul  
-Dohot kopi ni humbang amang sodap nai  
+Manatap sian Sipinsur  
+Marlange tu Bakara amang sonang nai  
+Jagal hoda Doloksanggul  
+Dohot kopi ni Humbang amang sodap nai
+
 Sian tarabintang tu paranginan  
 Luat na bidang jala uli  
-Ai tung bahat do suansuanani  
+Ai tung bahat do suan-suanani  
 Ramos do parbue nai
 
-Manatap sian sipinsur  
-Marlange tu bakara amang sonang nai  
-Jagal hoda doloksanggul  
-Dohot kopi ni humbang amang sodap nai  
+Manatap sian Sipinsur  
+Marlange tu Bakara amang sonang nai  
+Jagal hoda Doloksanggul  
+Dohot kopi ni Humbang amang sodap nai
+
+Manatap sian Sipinsur  
+Marlange tu Bakara amang sonang nai  
+Jagal hoda Doloksanggul  
+Dohot kopi ni Humbang amang sodap nai
+
 Sian tarabintang tu paranginan  
 Luat na bidang jala uli  
-Ai tung bahat do suansuanani  
-Ramos do parbue nai  
-Ai tung bahat do suansuanani  
+Ai tung bahat do suan-suanani  
 Ramos do parbue nai
+
+Ai tung bahat do suan-suanani  
+Ramos do parbue nai  
+Ramos do parbue nai  
+Humbahas huta na uli
