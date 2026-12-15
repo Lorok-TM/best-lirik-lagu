@@ -62,34 +62,44 @@ disableHugoGeneratorInject = true
   changefreq = 'weekly'
   priority = 0.5
 
-disableKinds = ["RSS"]
+disableKinds = ["RSS", "sitemap"]
 
 [outputs]
-  home = ["HTML", "SITEMAPRSS", "NewsSitemap", "LinkScanner"]
+  home = ["HTML", "SitemapIndex", "SitemapPost", "SITEMAPRSS", "NewsSitemap", "LinkScanner"]
   page = ["HTML"]
   section = ["HTML"]
 
 [mediaTypes]
   [mediaTypes."application/rss+xml"]
     suffixes = ["rss"]
+  [mediaTypes."application/xml"]
+    suffixes = ["xml"]
 
 [outputFormats]
+  [outputFormats.SitemapIndex]
+    mediaType = "application/xml"
+    baseName = "sitemap"
+    isPlainText = true
+    notAlternative = true
+  [outputFormats.SitemapPost]
+    mediaType = "application/xml"
+    baseName = "sitemap-post"
+    isPlainText = true
+    notAlternative = true
   [outputFormats.SITEMAPRSS]
     mediaType = "application/rss+xml"
     baseName = "sitemap"
     isHTML = false
     isFeed = true
-
-[outputFormats.LinkScanner]
-  mediaType = "application/json"
-  baseName = "link-report"
-  isHTML = false
-
-[outputFormats.NewsSitemap]
-  mediaType = "application/xml"
-  baseName = "sitemap-news"
-  isHTML = false
-  isPlainText = false
+  [outputFormats.LinkScanner]
+    mediaType = "application/json"
+    baseName = "link-report"
+    isHTML = false
+  [outputFormats.NewsSitemap]
+    mediaType = "application/xml"
+    baseName = "sitemap-news"
+    isHTML = false
+    isPlainText = false
 
 [minify]
   minifyOutput = true
