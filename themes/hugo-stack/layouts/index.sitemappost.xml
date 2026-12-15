@@ -8,9 +8,9 @@
   {{- $chunkPosts := $posts | after $offset | first $perPage -}}
   {{- $filename := printf "sitemap-post-%d.xml" $i -}}
 
-  {{- $xml := slice '<?xml version="1.0" encoding="utf-8" standalone="yes"?>' -}}
-  {{- $xml = $xml | append '<?xml-stylesheet type="text/xsl" href="/sitemap-style.xsl"?>' -}}
-  {{- $xml = $xml | append '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' -}}
+  {{- $xml := slice `<?xml version="1.0" encoding="utf-8" standalone="yes"?>` -}}
+  {{- $xml = $xml | append `<?xml-stylesheet type="text/xsl" href="/sitemap-style.xsl"?>` -}}
+  {{- $xml = $xml | append `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">` -}}
 
   {{- range $chunkPosts -}}
     {{- if .Permalink -}}
