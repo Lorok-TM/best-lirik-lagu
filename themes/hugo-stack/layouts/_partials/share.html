@@ -1,28 +1,40 @@
+{{- $title := replace .Title " " "+" -}}
+{{- $url := .Permalink -}}
+
+{{- $waAttr := printf `href="https://api.whatsapp.com/send?text=%s+-+%s"` $title $url | safeHTMLAttr -}}
+{{- $fbAttr := printf `href="https://www.facebook.com/sharer/sharer.php?u=%s"` $url | safeHTMLAttr -}}
+{{- $twAttr := printf `href="https://twitter.com/intent/tweet?text=%s&url=%s"` $title $url | safeHTMLAttr -}}
+
 <div class="social-share" style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ddd;">
-  <span>Share</span> 
-    <h2 class="bestshare">Lyrics "{{ .Title }}"</h2> 
-  <span>to :</span>
+  <p style="margin-bottom: 0.5rem; font-weight: bold;">Bagikan postingan ini:</p>
   <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-    <a class="whatsapp" href="https://api.whatsapp.com/send?text={{ .Title }}+-+{{ .Permalink }}" 
+    
+    <!-- WhatsApp -->
+    <a {{ $waAttr }}
        target="_blank" 
        rel="noopener noreferrer" 
        aria-label="Bagikan ke WhatsApp"
        style="background-color: #25D366; color: #fff; padding: 8px 14px; text-decoration: none; border-radius: 4px; font-size: 14px;">
        WhatsApp
     </a>
-    <a class="facebook" href="https://www.facebook.com/sharer.php?u={{ .Permalink }}" 
+
+    <!-- Facebook -->
+    <a {{ $fbAttr }}
        target="_blank" 
        rel="noopener noreferrer" 
        aria-label="Bagikan ke Facebook"
        style="background-color: #1877F2; color: #fff; padding: 8px 14px; text-decoration: none; border-radius: 4px; font-size: 14px;">
        Facebook
     </a>
-    <a class="twitter" href="https://twitter.com/intent/tweet?text={{ .Title }}&url={{ .Permalink }}" 
+
+    <!-- Twitter / X -->
+    <a {{ $twAttr }}
        target="_blank" 
        rel="noopener noreferrer" 
        aria-label="Bagikan ke Twitter"
        style="background-color: #000000; color: #fff; padding: 8px 14px; text-decoration: none; border-radius: 4px; font-size: 14px;">
        Twitter / X
     </a>
+
   </div>
 </div>
