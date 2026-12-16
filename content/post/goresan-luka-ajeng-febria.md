@@ -3,7 +3,7 @@ author: Katrok
 title: "Goresan Luka - Ajeng Febria"
 date: 2026-12-15T11:36:00Z
 slug: goresan-luka-ajeng-febria
-featured: false
+featured: true
 draft: false
 categories: 
   - "Dangdut"
