@@ -20,10 +20,10 @@
 {{- define "main" -}}
 {{- partial "breadcrumbs.html" . -}}
 {{- partial "article/article.html" . -}}
-{{- partial "share.html" . -}}
-{{ partial "article/components/related-content" . }}
 {{- /* KIYE KODE SING DISISIPKE */ -}}
 {{- if eq .Section "post" -}}
+{{- partial "share.html" . -}}
+{{- partial "article/components/related-content" . -}}
 {{- partial "article/components/navigation.html" . -}}
 {{- end -}}
 {{- end -}}
