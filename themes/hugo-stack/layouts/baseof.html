@@ -201,13 +201,6 @@ main,aside,footer{position:relative}
 .post-info,.author-info,.time-info,.post-meta,.meta,.date,time{font-size:13px}
 .post-info a,.post-meta a{font-weight:bold}
 
-{{- /* BLOCKQUOTE - SHARE */ -}}
-.sharethis-inline-share-buttons{margin:24px 0}
-.sharethis-inline-share-buttons#st-1 .st-btn[data-network='whatsapp'],.sharethis-inline-share-buttons#st-1 .st-btn[data-network='sharethis']{background-color:#1f883d;color:#fff}
-.st-logo img{height:16px;width:96px;max-width:96px}
-.st-disclaimer{display:none}
-blockquote{margin:24px 0;padding:15px;background-color:var(--gray-1);border-radius:5px}blockquote p:last-child{margin-bottom:0}
-
 {{- /* RECENT FEATURED RELATED SIDEBAR */ -}}
 .ads-sidebar{max-width:320px;margin:20px auto 0 auto}
 .ads-sidebar img{width:100%;height:auto;display:block}
@@ -283,6 +276,10 @@ html:has(#toggle:checked),body:has(#toggle:checked){overflow:hidden}
 .navigation a{display:flex;flex-direction:column}
 .youtube-player{aspect-ratio:16/9;background-color:rgb(155 155 155/.1);position:relative;overflow:hidden;margin:24px auto;text-align:center}
 .youtube-player iframe,.youtube-player img,.youtube-player object,.youtube-player embed{position:absolute;display:block;overflow:hidden;top:0;left:0;max-width:100%;width:100%;min-height:100%;height:100%;margin:0;border:none}
+.share-box{margin:20px 0}
+.social-share{display:flex;flex-direction:row;flex-wrap:nowrap;justify-content:space-around;gap:10px}
+.social-share a{font-size:14px;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;gap:5px}
+blockquote{margin:24px 0;padding:15px;background-color:var(--gray-1);border-radius:5px}blockquote p:last-child{margin-bottom:0}
 {{- end -}}
 
 {{- /* KONDISI MULTIPLE POST == ARCHIVES == DUDU SINGLE PAGE */ -}}
