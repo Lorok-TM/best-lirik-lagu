@@ -3,7 +3,7 @@ author: Katrok
 title: "Indah Delvia - Bia Jo Uda Sampai Mati"
 date: 2026-12-15T11:33:00Z
 slug: indah-delvia-bia-jo-uda-sampai-mati
-featured: true
+featured: false
 draft: false
 categories: 
   - "Minang"

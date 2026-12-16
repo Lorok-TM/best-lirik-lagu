@@ -3,7 +3,7 @@ author: Katrok
 title: "Terimakasihku - Perkusi"
 date: 2026-12-15T00:41:00Z
 slug: terimakasihku-perkusi
-featured: true
+featured: false
 draft: false
 categories: 
   - "Indo"
