@@ -1,5 +1,5 @@
-{{- $title := .Title | urlquery -}}
-{{- $url := .Permalink | urlquery -}}
+{{- $title := replace .Title " " "+" -}}
+{{- $url := .Permalink -}}
 <div class="social-share" style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ddd;">
   <span>Share</span> 
     <h2 class="bestshare">Lyrics "{{ .Title }}"</h2> 
