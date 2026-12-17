@@ -15,7 +15,7 @@
 {{- end -}}
 
 {{- if eq .Kind "404" -}}
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex,follow">
 {{- end -}}
 
 {{- $title := partial "data/title" . -}}

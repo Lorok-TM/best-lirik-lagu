@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
-Disallow: /tags/
+Disallow: /putri-lestari
+Disallow: /budi-yanto
+Disallow: /budi-mahendra
+Disallow: /stafa-band
 
 Sitemap: https://bestliriklagu.com/sitemap.xml
-Sitemap: https://bestliriklagu.com/sitemap-news.xml
