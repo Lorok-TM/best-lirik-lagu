@@ -3,7 +3,7 @@ author: Katrok
 title: "Nurma paejah Adella - Lonceng Tengah Malam"
 date: 2026-12-15T11:40:00Z
 slug: nurma-paejah-adella-lonceng-tengah-malam
-featured: true
+featured: false
 draft: false
 categories: 
   - "Dangdut"
