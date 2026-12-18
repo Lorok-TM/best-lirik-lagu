@@ -9,8 +9,6 @@ categories:
   - "Tapsel"
 ---
 
-<div class="youtube-player" data-id="x2gLOnqGNXA"></div>
-
 Salak botik manggis  
 Obanon tu aek godang  
 Marsak sibuk magis  

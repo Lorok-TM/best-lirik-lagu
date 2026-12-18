@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="47NBJbWdHgo"></div>
-
 Dek cinto ka uda denai turuik kama malangkah  
 Dek sayang ka uda rila badan tabaok susah  
 Indak ka di sio sio adiak batumpang badan diri ko  

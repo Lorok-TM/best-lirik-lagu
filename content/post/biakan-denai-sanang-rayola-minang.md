@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="my6HlXsPiaI"></div>
-
 Uda kito kini kan alah sudah  
 Usah cinto dikana kana  
 Lupokanlah sagalonyo  
