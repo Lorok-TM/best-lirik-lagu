@@ -33,9 +33,9 @@ You can find more information about RSS sitemaps on <a href="https://sitemaps.or
             <table id="sitemap">
                 <thead>
                     <tr>
-                        <th width="50%">Judul Lirik / Halaman</th>
-                        <th width="30%">Link URL</th>
-                        <th width="20%">Tanggal Rilis (PubDate)</th>
+                        <th width="50%">Title</th>
+                        <th width="30%">URL</th>
+                        <th width="20%">Date</th>
                     </tr>
                 </thead>
                 <tbody>
