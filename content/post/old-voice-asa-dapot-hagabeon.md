@@ -9,8 +9,6 @@ categories:
   - "Batak"
 ---
 
-<div class="youtube-player" data-id="UIjW81qMQ3Q"></div>
-
 Gabe do damang dainang  
 Dililiti andorna  
 Simpan hami sude  

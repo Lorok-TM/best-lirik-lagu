@@ -9,8 +9,6 @@ categories:
   - "Sunda"
 ---
 
-<div class="youtube-player" data-id="TdFeyH8A3_Q"></div>
-
 __(Demi Kabogoh)__
 
 Sanajan luhur puncak gunung  

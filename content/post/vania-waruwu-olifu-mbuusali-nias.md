@@ -9,8 +9,6 @@ categories:
   - "Nias"
 ---
 
-<div class="youtube-player" data-id="yRuT55w1nJA"></div>
-
 Uila bamböröta waso dödöu waedöna  
 Mefao ita balala hadarua ita lösingila  
 Öwaö hadia lösala nau be ligu sisambua

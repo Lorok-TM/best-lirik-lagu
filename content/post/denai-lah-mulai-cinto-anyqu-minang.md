@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="6dQnHPahAhg"></div>
-
 Tasirok sirok darahko didalam dado da  
 Tiok uda mamandang ka denai  
 Denai hilang pangana ndak tantu ka dikaca  

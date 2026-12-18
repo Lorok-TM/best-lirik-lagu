@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="GMtHSaytqjw"></div>
-
 Lah bausaho denai mancari karajo  
 Sampai kiniko indak kunjuang dapek juo  
 Sio sio den basikolah tinggi tinggi  

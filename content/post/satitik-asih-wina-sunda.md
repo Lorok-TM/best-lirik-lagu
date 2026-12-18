@@ -9,8 +9,6 @@ categories:
   - "Sunda"
 ---
 
-<div class="youtube-player" data-id="VL59mdRTSbw"></div>
-
 Aduh geuning ku teu sangka  
 Ku nasib diri  
 Aduh geuning ku teu nyana  
@@ -26,5 +24,3 @@ Batin ceurik balilihan
 Ngajerit maratan langit  
 Ngoceak maratan jagat  
 Nasib cinta kalunta lunta
-
-Bersambung ... by MATANE Putri Lestari PICAK

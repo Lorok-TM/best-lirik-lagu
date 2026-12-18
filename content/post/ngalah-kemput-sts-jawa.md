@@ -9,8 +9,6 @@ categories:
   - "Jawa"
 ---
 
-<div class="youtube-player" data-id="_o-YZr81YhY"></div>
-
 Aku tak sing ngalah  
 Mergo kahanane uwis ora genah  
 Opo mending pisah  

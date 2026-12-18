@@ -9,8 +9,6 @@ categories:
   - "Melayu"
 ---
 
-<div class="youtube-player" data-id="sF-JUINt7kU"></div>
-
 Tulus cintaku mengapa kau bagi  
 Kesetiaanku engkau curangi  
 Kasih sayangku bagai tak berarti  

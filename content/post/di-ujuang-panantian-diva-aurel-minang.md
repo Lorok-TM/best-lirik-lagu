@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="IegxV7yLawM"></div>
-
 Riak riak bamain tanang  
 Maimbau imbau ka maso dulu  
 Jikok takana mato balinang  

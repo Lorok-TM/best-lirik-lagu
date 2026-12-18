@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="g1JhoipV4ZY"></div>
-
 Hari lah hampia rayo uda ndak bakaba  
 Rusuah hati denai ko yo mamikiakan uda  
 Langang lah den rasokan katiko balimau  

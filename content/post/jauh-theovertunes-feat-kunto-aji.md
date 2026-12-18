@@ -9,8 +9,6 @@ categories:
   - "Indo"
 ---
 
-<div class="youtube-player" data-id="zcF2Lpqf648"></div>
-
 Jauh jauh  
 Jauh jauh  
 Kamu jauh

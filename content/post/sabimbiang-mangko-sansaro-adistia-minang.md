@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="Ppo8xqw4YeY"></div>
-
 Cubo lah denai cubo cari  
 Jalan untuak manyalasaikannyo  
 Takuruang badan  

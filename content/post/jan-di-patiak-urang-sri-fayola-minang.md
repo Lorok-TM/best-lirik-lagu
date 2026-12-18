@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="9XNJl_Nwqko"></div>
-
 Pikia pikia bana kok lai sayang  
 Jan batingkah dibalakang  
 Bia bamanih muluik uda bakato  

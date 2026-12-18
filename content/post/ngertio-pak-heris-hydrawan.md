@@ -9,8 +9,6 @@ categories:
   - "Jawa"
 ---
 
-<div class="youtube-player" data-id="TlxykoM6X-M"></div>
-
 Tak akoni kabeh iki ginarise gusti  
 Sadar diri aku ra biso ngowahi
 

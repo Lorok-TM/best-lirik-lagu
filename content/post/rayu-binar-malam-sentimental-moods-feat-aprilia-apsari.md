@@ -9,8 +9,6 @@ categories:
   - "Indo"
 ---
 
-<div class="youtube-player" data-id="QQqknC-ogF8"></div>
-
 Aku akan menjadi bulan  
 Saat matahari terbenam  
 Kan kunikmati kilaumu  

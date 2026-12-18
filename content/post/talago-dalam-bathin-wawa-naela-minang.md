@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="zETjK0x17Xs"></div>
-
 Indak ka karuah talago dalam bathin  
 Ndak ka baraliah cinto ko ka nan lain  
 Hanyolah diri uda den sayang  

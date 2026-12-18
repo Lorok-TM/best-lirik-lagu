@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="IRgAJ8BnK-Y"></div>
-
 Gamangnyo hati kama dikadukan  
 Manunggu janji nan ka ditapati  
 Lah larek badan dek manantikan  

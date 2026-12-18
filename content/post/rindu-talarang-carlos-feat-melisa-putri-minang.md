@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="rWN2qgkNcv0"></div>
-
 Labek buahnyo manggih di ladang  
 Masak lai masam sa uleh  
 Harok di hati bakasiah sayang  

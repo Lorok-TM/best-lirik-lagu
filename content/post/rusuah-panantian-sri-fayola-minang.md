@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="0AoqZPBGukM"></div>
-
 Bamulo uda mamintak jalan  
 Dek uda kini lah basayok  
 Jalang lah rantau jo cito uda  

@@ -9,8 +9,6 @@ categories:
   - "Aceh"
 ---
 
-<div class="youtube-player" data-id="JcZd3-UtuPA"></div>
-
 Bungông  
 Dönya peukeunông bak tangké ka mala  
 Rapöh  

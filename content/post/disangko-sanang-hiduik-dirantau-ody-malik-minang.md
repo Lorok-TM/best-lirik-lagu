@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="QjwqZyDaimA"></div>
-
 Den tinggakan ranah bundo  
 Den cubo hiduik dirantau urang  
 Ma adu nasib kok lai ka sanang  

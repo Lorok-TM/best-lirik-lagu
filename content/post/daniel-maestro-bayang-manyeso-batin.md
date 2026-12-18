@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="1UvRm9fTvtY"></div>
-
 Siang jo malam taruih mambayang  
 Rupo nan manyeso  
 Sadangnyo tumbuah tinggi manjulang  

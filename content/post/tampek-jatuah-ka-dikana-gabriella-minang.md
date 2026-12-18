@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="pqzN7KTzLGA"></div>
-
 Indak ka denai cari  
 Indak ka denai nanti  
 Sakali uda tinggakan jan babaliak lai  

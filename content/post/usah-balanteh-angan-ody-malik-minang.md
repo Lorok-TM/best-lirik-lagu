@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="g4sIvLOqW8g"></div>
-
 Usah tuan balanteh angan  
 Upek caraco tuan barikan  
 Urang nan bansaik paibo hati

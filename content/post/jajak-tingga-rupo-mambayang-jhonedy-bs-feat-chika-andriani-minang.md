@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="Z4tmcoM_cWQ"></div>
-
 Buruang lah lapeh tabang tinggi  
 Sangkak tingga kini bamanuang  
 Awan bararak den tangisi  

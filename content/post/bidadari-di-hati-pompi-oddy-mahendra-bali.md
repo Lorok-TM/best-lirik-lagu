@@ -9,8 +9,6 @@ categories:
   - "Bali"
 ---
 
-<div class="youtube-player" data-id="7FzHyMVIZWE"></div>
-
 Terlalu sayang beli kapining ragan adi  
 Kejep dogen adi sing ade  
 Keneh beline sube inguh  

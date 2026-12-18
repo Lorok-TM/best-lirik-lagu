@@ -9,8 +9,6 @@ categories:
   - "Batak"
 ---
 
-<div class="youtube-player" data-id="79rlof3eezY"></div>
-
 Nungga hu jalo suratmi da hasian  
 Nga hu attusi aha na ni dokkonmi  
 Makkilala do rohakku  

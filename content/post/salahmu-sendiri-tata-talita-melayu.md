@@ -9,8 +9,6 @@ categories:
   - "Melayu"
 ---
 
-<div class="youtube-player" data-id="plsIB4nVQ5Q"></div>
-
 Puas sudah ku mencintaimu..  
 Luas sudah sabarku untukmu..  
 Walau kau acuh tak acuh..  

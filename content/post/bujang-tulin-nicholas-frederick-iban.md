@@ -9,8 +9,6 @@ categories:
   - "Iban"
 ---
 
-<div class="youtube-player" data-id="aJRwBsVwRJk"></div>
-
 Enti nuan endang amai rindu  
 Aku sigi setuju  
 Masu tanchut enggau masu baju  

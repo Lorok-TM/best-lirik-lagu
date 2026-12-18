@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="7n0j2dRsou0"></div>
-
 Maso ka maso  
 Badabua ombak dipantai  
 Dipasia kalandai juo  

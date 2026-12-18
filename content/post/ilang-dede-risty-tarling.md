@@ -9,8 +9,6 @@ categories:
   - "Tarling"
 ---
 
-<div class="youtube-player" data-id="A6taH_yweUg"></div>
-
 Coba inget maning  
 Sapa sing wis kesanding  
 Coba pikiraken  

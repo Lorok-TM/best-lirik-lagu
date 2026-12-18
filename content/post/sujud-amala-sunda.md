@@ -9,8 +9,6 @@ categories:
   - "Sunda"
 ---
 
-<div class="youtube-player" data-id="oQCQPW0HVFg"></div>
-
 Tengah peuting  
 Dina jempling abdi nyaring  
 Rus ras kana paripolah  

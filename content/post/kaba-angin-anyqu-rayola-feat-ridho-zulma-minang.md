@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="0ExuMn1Y1JA"></div>
-
 Parasaan ndak lamak mambuek hati samak mandanga kaba angin  
 Antah Iyo ntah indak tapi hati badatak badan den angek dingin  
 Ruponyo Iyo juo uda nan denai cinto alah manyun tiang urang  

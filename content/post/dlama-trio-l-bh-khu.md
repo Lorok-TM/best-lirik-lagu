@@ -9,8 +9,6 @@ categories:
   - "Nias"
 ---
 
-<div class="youtube-player" data-id="oDaAsAeg-Uw"></div>
-
 Nau'angeragö ba dödö  
 Sindruhu wa yaugö no faehu fabö'ö  
 He göi lagu mö lega mö  

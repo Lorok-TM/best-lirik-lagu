@@ -9,8 +9,6 @@ categories:
   - "Minang"
 ---
 
-<div class="youtube-player" data-id="FNL-qlfEHlQ"></div>
-
 Cukuik sapatah kato sajo  
 Nan kini sadang den nantikan  
 Kabaranti sampai disiko  
