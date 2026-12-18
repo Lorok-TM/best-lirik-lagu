@@ -41,7 +41,7 @@ function readDir(dir) {
           if (diffDays <= 2) {
             const slug = data.slug || path.basename(file, '.md');
             const permalink = `${domain}/${slug}/`;
-            const formattedDate = postDate.toISOString();
+            const formattedDate = postDate.toISOString().replace('.000Z', '+00:00');
 
             // 2. Golek data-id saka <div class="youtube-player" data-id="..."> ing isi postingan
             const ytMatch = content.match(/youtube-player[^>]+data-id=["']([^"']+)["']/i);
