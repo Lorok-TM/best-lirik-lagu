@@ -53,7 +53,7 @@ function readDir(dir) {
             const imgUrl = data.image || ytImage || "https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp";
             
             urlsToNotify.push(permalink);
-            xmlEntries += `  <url>
+            xmlEntries += `<url>
     <loc><![CDATA[${permalink}]]></loc>
     <news:news>
       <news:publication>
@@ -82,12 +82,10 @@ readDir(contentDir);
 // Nulis file fisik neng njero folder public hasil build Hugo
 const publicSitemapPath = './public/sitemap-news.xml';
 if (fs.existsSync('./public')) {
-  const fullXml = `<?xml version="1.0" encoding="utf-8" ?>
+  const fullXml = `<?xml version="1.0" encoding="UTF-8" ?>
 <?xml-stylesheet type="text/xsl" href="/sitemap-news-style.xsl" ?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-\n${xmlEntries}</urlset>`;
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${xmlEntries}</urlset>`;
   
   fs.writeFileSync(publicSitemapPath, fullXml, 'utf8');
   console.log(`[SUKSES BUILD] Sitemap-news.xml dinamis otomatis siap!`);
