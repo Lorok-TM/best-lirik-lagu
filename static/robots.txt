@@ -6,3 +6,5 @@ Disallow: /budi-mahendra
 Disallow: /stafa-band
 
 Sitemap: https://bestliriklagu.com/sitemap.xml
+Sitemap: https://bestliriklagu.com/sitemap-news.xml
+Sitemap: https://bestliriklagu.com/sitemap.rss

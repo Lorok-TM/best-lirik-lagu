@@ -8,16 +8,16 @@
   {{- $chunkPosts := $posts | after $offset | first $perPage -}}
   {{- $filename := printf "post-sitemap%d.xml" $i -}}
 
-  {{- $xml := slice (printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>") }}
-  {{- $xml = $xml | append (printf "<?xml-stylesheet type=\"text/xsl\" href=\"/sitemap-style.xsl\"?>") }}
-  {{- $xml = $xml | append (printf "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\">") }}
+  {{- $xml := slice (printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>") -}}
+  {{- $xml = $xml | append (printf "<?xml-stylesheet type=\"text/xsl\" href=\"/sitemap-style.xsl\"?>") -}}
+  {{- $xml = $xml | append (printf "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\">") -}}
 
   {{- range $chunkPosts -}}
     {{- if .Permalink -}}
-      {{- $xml = $xml | append "<url>" }}
-      {{- $xml = $xml | append (printf "<loc>%s</loc>" .Permalink) }}
+      {{- $xml = $xml | append "<url>" -}}
+      {{- $xml = $xml | append (printf "<loc>%s</loc>" .Permalink) -}}
       {{- if not .Lastmod.IsZero -}}
-      {{- $xml = $xml | append (printf "<lastmod>%s</lastmod>" (.Lastmod.Format "2006-01-02T15:04:05-07:00")) }}
+      {{- $xml = $xml | append (printf "<lastmod>%s</lastmod>" (.Lastmod.Format "2006-01-02T15:04:05-07:00")) -}}
       {{- end -}}
 {{- /* TIDAK DI CETAK
       {{- with .Sitemap.ChangeFreq -}}
@@ -27,7 +27,7 @@
         {{- $xml = $xml | append (printf "<priority>%v</priority>" .Sitemap.Priority) -}}
       {{- end -}}
 */ -}}
-      {{- $xml = $xml | append "</url>" }}
+      {{- $xml = $xml | append "</url>" -}}
     {{- end -}}
   {{- end -}}
 
