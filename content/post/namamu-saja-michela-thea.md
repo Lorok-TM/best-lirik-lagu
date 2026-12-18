@@ -3,7 +3,7 @@ author: Katrok
 title: "Namamu Saja - Michela Thea"
 date: 2026-12-17T04:46:00Z
 slug: namamu-saja-michela-thea
-featured: false
+featured: true
 draft: false
 categories: 
   - "Indo"

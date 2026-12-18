@@ -39,10 +39,10 @@ a:hover{text-decoration:underline}
         <table>
           <thead>
             <tr>
-              <th>URL / Alamat Halaman</th>
-              <th>Update Terakhir</th>
-              <th>Frekuensi</th>
-              <th>Prioritas</th>
+              <th>URL</th>
+              <th>Last Modified</th>
+              {{- /* <th>Frekuensi</th> */ -}}
+              {{- /* <th>Prioritas</th> */ -}}
             </tr>
           </thead>
           <tbody>
@@ -53,8 +53,8 @@ a:hover{text-decoration:underline}
                   <a href="{$itemURL}" target="_blank" rel="noopener"><xsl:value-of select="sitemap:loc"/></a>
                 </td>
                 <td><xsl:value-of select="substring(sitemap:lastmod,1,10)"/></td>
-                <td><xsl:value-of select="sitemap:changefreq"/></td>
-                <td><xsl:value-of select="sitemap:priority"/></td>
+                {{- /* <td><xsl:value-of select="sitemap:changefreq"/></td> */ -}}
+                {{- /* <td><xsl:value-of select="sitemap:priority"/></td> */ -}}
               </tr>
             </xsl:for-each>
           </tbody>

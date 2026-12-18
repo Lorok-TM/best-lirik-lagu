@@ -3,7 +3,7 @@ author: Katrok
 title: "Cinta Dibalas Dusta - Luvia Band"
 date: 2026-12-16T20:53:00Z
 slug: cinta-dibalas-dusta-luvia-band
-featured: false
+featured: true
 draft: false
 categories: 
   - "Band"

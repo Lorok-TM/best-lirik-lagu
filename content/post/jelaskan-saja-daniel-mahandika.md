@@ -3,7 +3,7 @@ author: Katrok
 title: "Jelaskan Saja - Daniel Mahandika"
 date: 2026-12-17T04:38:00Z
 slug: jelaskan-saja-daniel-mahandika
-featured: false
+featured: true
 draft: false
 categories: 
   - "Indo"
