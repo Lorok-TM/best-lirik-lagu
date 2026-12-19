@@ -3,7 +3,7 @@ author: Katrok
 title: "Tidak Apa Apa - Irfan Hadari"
 date: 2026-12-17T04:43:00Z
 slug: tidak-apa-apa-irfan-hadari
-featured: true
+featured: false
 draft: false
 categories: 
   - "Indo"
