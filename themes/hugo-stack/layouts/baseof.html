@@ -25,11 +25,11 @@
     "@context": "https://schema.org",
     "@type": "NewsMediaOrganization",
     "name": "Bestliriklagu.com",
-    "url": {{ site.BaseURL | jsonify }},
-    "description": {{ (site.Params.description | default site.Title) | jsonify }},
+    "url": {{ site.BaseURL | jsonify | safeJS }},
+    "description": {{ (site.Params.description | default site.Title) | jsonify | safeHTMLAttr }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ $logoURL | jsonify }},
+      "url": {{ $logoURL | jsonify | safeJS }},
       "width": 512,
       "height": 512
     },
@@ -49,7 +49,7 @@
     },
     "knowsAbout": [
       {{- range $i, $tax := site.Taxonomies.categories -}}
-        {{- if $i }},{{ end }}{{ $tax.Page.Title | jsonify }}
+        {{- if $i }},{{ end }}{{ $tax.Page.Title | jsonify | safeJS }}
       {{- end -}}
     ],
     "parentOrganization": {
@@ -62,10 +62,10 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Bestliriklagu.com",
-    "url": {{ site.BaseURL | jsonify }},
+    "url": {{ site.BaseURL | jsonify | safeJS }},
     "potentialAction": {
       "@type": "SearchAction",
-      "target": {{ printf "https://www.google.com/search?q={search_term_string}&sitesearch=%s" $domain | jsonify }},
+      "target": {{ printf "https://www.google.com/search?q={search_term_string}&sitesearch=%s" $domain | jsonify | safeJS }},
       "query-input": "required name=search_term_string"
     }
   }
