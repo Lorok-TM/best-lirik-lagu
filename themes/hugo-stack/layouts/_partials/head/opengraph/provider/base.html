@@ -53,7 +53,7 @@
   "@type":"CollectionPage",
   "@id":"https://bestliriklagu.com/",
   "url":"https://bestliriklagu.com/",
-  "name":{{ printf "%s - Gudang Lyrics Terlengkap dan Terbaru" $title | safeHTMLAttr }},
+  "name":{{ printf "Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap" $title | safeHTMLAttr }},
   "isPartOf":{"@id":"https://bestliriklagu.com/#website"},
   "description":{{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},
   "image": {
@@ -74,7 +74,7 @@
   "@type":"WebSite",
   "@id":"https://bestliriklagu.com/#website",
   "url":"https://bestliriklagu.com/",
-  "name":"Best Lirik Lagu",
+  "name":"Bestliriklagu.com",
   "description":"Gudang Lirik Lagu Indonesia",
   "image": {
     "@type": "ImageObject",
@@ -120,7 +120,7 @@
   {"@type":"WebSite",
   "@id":"https://bestliriklagu.com/#website",
   "url":"https://bestliriklagu.com/",
-  "name":"Best Lirik Lagu",
+  "name":"Bestliriklagu.com",
   "description":"Gudang Lirik Lagu Indonesia",
   "image": {
     "@type": "ImageObject",
@@ -138,7 +138,7 @@
 
 {{- /* =====META OG FACEBOOK===== */ -}}
 {{- if .IsHome -}}
-<meta property="og:title" {{ printf "content=\"%s - Gudang Lyrics Terlengkap dan Terbaru\"" $title | safeHTMLAttr }}>
+<meta property="og:title" {{ printf "content=\"Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap\"" $title | safeHTMLAttr }}>
 {{- else if and .IsPage (strings.HasSuffix .RelPermalink "/author/katrok/") -}}
 <meta property="og:title" {{ printf "content=\"Author Name: %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if eq .Layout "archives" -}}

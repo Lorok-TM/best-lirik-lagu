@@ -44,7 +44,7 @@ disableHugoGeneratorInject = true
   weight = 80
   
 [params]
-  description = "Kumpulan lirik lagu terbaru dan terbaik para penyanyi dan musisi dari Daerah Sabang sampai Merauke Indonesia hingga Manca Negara."
+  description = "Bestliriklagu.com gudang lirik lagu terbaru dan terlengkap, dari para penyanyi dan musisi daerah Sabang sampai Merauke, Indonesia hingga Manca Negara"
   author = "Katrok"
   showRelated = true
   relatedLimit = 3

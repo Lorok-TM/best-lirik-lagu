@@ -23,7 +23,7 @@
 {{- $title := partial "data/title" . -}}
 <title>
 {{- if .IsHome -}}
-{{ .Site.Title }} - Gudang Lyrics Terlengkap dan Terbaru
+Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap
 {{- else if and .IsPage (strings.HasSuffix .RelPermalink "/author/katrok/") -}}
 Author Name: {{ $title }} - {{ .Site.Title }}
 {{- else if eq .Layout "archives" -}}

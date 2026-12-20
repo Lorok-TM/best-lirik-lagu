@@ -3,7 +3,7 @@ author: Katrok
 title: "Arjuna - Jacson Zeran feat. Hendri Tallane"
 date: 2026-12-17T14:00:00Z
 slug: arjuna-jacson-zeran-feat-hendri-tallane
-featured: true
+featured: false
 draft: false
 categories: 
   - "Timur"

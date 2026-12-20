@@ -3,7 +3,7 @@ author: Katrok
 title: "Aku Tak Kau Hiraukan - Shinta Arsinta"
 date: 2026-12-17T11:32:00Z
 slug: aku-tak-kau-hiraukan-shinta-arsinta
-featured: true
+featured: false
 draft: false
 categories: 
   - "Dangdut"
