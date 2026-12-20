@@ -1,6 +1,6 @@
 {
   "id": "?pwa=bestliriklagu",
-  "name": "Best Lirik Lagu",
+  "name": "Bestliriklagu.com",
   "short_name": "Best Lyrics",
   "start_url": "https://bestliriklagu.com/",
   "display_override": ["standalone"],
@@ -12,7 +12,7 @@
   "dir": "ltr",
   "orientation": "any",
   "prefer_related_applications": false,
-  "description": "Best Lirik Lagu adalah situs lirik lagu terlengkap yang menghadirkan keindahan bahasa dari Sabang sampai Merauke. Temukan ribuan lirik lagu Indonesia populer, lagu hits lawas, hingga tembang daerah dari berbagai suku.",
+  "description": "Bestliriklagu.com adalah situs lirik lagu terlengkap yang menghadirkan keindahan bahasa dari Sabang sampai Merauke. Temukan ribuan lirik lagu Indonesia populer, lagu hits lawas, hingga tembang daerah dari berbagai suku.",
   "icons": [
     {
       "src": "https://bestliriklagu.com/image/192.png",
