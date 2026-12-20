@@ -138,7 +138,7 @@
 
 {{- /* =====META OG FACEBOOK===== */ -}}
 {{- if .IsHome -}}
-<meta property="og:title" {{ printf "content=\"Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap\"" $title | safeHTMLAttr }}>
+<meta property="og:title" content="Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap">
 {{- else if and .IsPage (strings.HasSuffix .RelPermalink "/author/katrok/") -}}
 <meta property="og:title" {{ printf "content=\"Author Name: %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if eq .Layout "archives" -}}

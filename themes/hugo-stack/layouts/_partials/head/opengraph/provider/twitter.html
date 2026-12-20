@@ -2,7 +2,7 @@
 {{- $description := partialCached "data/description" . .RelPermalink -}}
 
 {{- if .IsHome -}}
-<meta name="twitter:title" {{ printf "content=\"Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap\"" $title | safeHTMLAttr }}>
+<meta name="twitter:title" content="Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap">
 {{- else if and .IsPage (strings.HasSuffix .RelPermalink "/author/katrok/") -}}
 <meta name="twitter:title" {{ printf "content=\"Author Name: %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if eq .Layout "archives" -}}
