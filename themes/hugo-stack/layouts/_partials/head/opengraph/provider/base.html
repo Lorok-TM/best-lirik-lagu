@@ -53,7 +53,7 @@
   "@type":"CollectionPage",
   "@id":"https://bestliriklagu.com/",
   "url":"https://bestliriklagu.com/",
-  "name":{{ printf "Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap" $title | safeHTMLAttr }},
+  "name":"Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap",
   "isPartOf":{"@id":"https://bestliriklagu.com/#website"},
   "description":{{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},
   "image": {
@@ -100,9 +100,9 @@
  "@graph":[{"@type":"CollectionPage",
   "@id":{{ .Permalink | jsonify | safeJS }},
   "url":{{ .Permalink | jsonify | safeJS }},
-  "name":{{ printf "Kumpulan Lirik Lagu %s - %s" $title .Site.Title | safeHTMLAttr }},
+  "name":{{ printf "Kumpulan Lirik Lagu %s - Bestliriklagu.com" $title | safeHTMLAttr }},
   "isPartOf":{"@id":"https://bestliriklagu.com/#website"},
-  "description":{{ printf "Kumpulan Lirik Lagu %s lengkap di %s, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title .Site.Title | safeHTMLAttr }},
+  "description":{{ printf "Kumpulan Lirik Lagu %s lengkap di Bestliriklagu.com, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title | safeHTMLAttr }},
   "image": {
     "@type": "ImageObject",
     "url": "https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp",
@@ -148,7 +148,7 @@
 {{- else if eq .Kind "taxonomy" -}}
 <meta property="og:title" {{ printf "content=\"List %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if eq .Kind "term" -}}
-<meta property="og:title" {{ printf "content=\"Kumpulan Lirik Lagu %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
+<meta property="og:title" {{ printf "content=\"Kumpulan Lirik Lagu %s - Bestliriklagu.com"" $title | safeHTMLAttr }}>
 {{- else if not .Page.IsPage -}}
 <meta property="og:title" {{ printf "content=\"List %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if .Page.IsPage -}}
@@ -160,7 +160,7 @@
 {{- end -}}
 
 {{- if eq .Kind "term" -}}
-<meta property="og:description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di %s, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title .Site.Title | safeHTMLAttr }}>
+<meta property="og:description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di Bestliriklagu.com, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title | safeHTMLAttr }}>
 {{- else -}}
 <meta property="og:description" {{ printf "content=\"%s\"" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }}>
 {{- end -}}

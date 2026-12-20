@@ -33,7 +33,7 @@ Lirik Lagu {{ $title }}
 {{- else if and .IsPage (eq .Section "page") -}}
 Page {{ $title }} - {{ .Site.Title }}
 {{- else if eq .Kind "term" -}}
-Kumpulan Lirik Lagu {{ $title }} - {{ .Site.Title }}
+Kumpulan Lirik Lagu {{ $title }} - Bestliriklagu.com
 {{- else -}}
 List {{ $title }} - {{ .Site.Title }}
 {{- end -}}
@@ -41,7 +41,7 @@ List {{ $title }} - {{ .Site.Title }}
 
 {{- $description := partialCached "data/description" . .RelPermalink -}}
 {{- if eq .Kind "term" -}}
-<meta name="description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di %s, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title .Site.Title | safeHTMLAttr }}>
+<meta name="description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di Bestliriklagu.com, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title | safeHTMLAttr }}>
 {{- else -}}
 <meta name="description" {{ printf "content=\"%s\"" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }}>
 {{- end -}}

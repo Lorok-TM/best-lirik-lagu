@@ -12,7 +12,7 @@
 {{- else if eq .Kind "taxonomy" -}}
 <meta name="twitter:title" {{ printf "content=\"List %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if eq .Kind "term" -}}
-<meta name="twitter:title" {{ printf "content=\"Kumpulan Lirik Lagu %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
+<meta name="twitter:title" {{ printf "content=\"Kumpulan Lirik Lagu %s - Bestliriklagu.com"" $title | safeHTMLAttr }}>
 {{- else if not .Page.IsPage -}}
 <meta name="twitter:title" {{ printf "content=\"List %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if .Page.IsPage -}}
@@ -24,7 +24,7 @@
 {{- end -}}
 
 {{- if eq .Kind "term" -}}
-<meta name="twitter:description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di %s, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title .Site.Title | safeHTMLAttr }}>
+<meta name="twitter:description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di Bestliriklagu.com, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title | safeHTMLAttr }}>
 {{- else -}}
 <meta name="twitter:description" {{ printf "content=\"%s\"" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }}>
 {{- end -}}
