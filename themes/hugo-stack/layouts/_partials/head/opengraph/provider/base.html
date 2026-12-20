@@ -148,7 +148,7 @@
 {{- else if eq .Kind "taxonomy" -}}
 <meta property="og:title" {{ printf "content=\"List %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if eq .Kind "term" -}}
-<meta property="og:title" {{ printf "content=\"Kumpulan Lirik Lagu %s - Bestliriklagu.com"" $title | safeHTMLAttr }}>
+<meta property="og:title" {{ printf "content=\"Kumpulan Lirik Lagu %s - Bestliriklagu.com\"" $title | safeHTMLAttr }}>
 {{- else if not .Page.IsPage -}}
 <meta property="og:title" {{ printf "content=\"List %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if .Page.IsPage -}}
