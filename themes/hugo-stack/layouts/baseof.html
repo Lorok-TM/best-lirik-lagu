@@ -19,6 +19,7 @@
 {{- $domain := (urls.Parse site.BaseURL).Host -}}
 {{- $logoPath := site.Params.logo | default "image/logo.png" -}}
 {{- $logoURL := $logoPath | absURL -}}
+{{- $description := partialCached "data/description" . .RelPermalink -}}
 <script type="application/ld+json">
 [
   {
@@ -26,7 +27,7 @@
     "@type": "NewsMediaOrganization",
     "name": "Bestliriklagu.com",
     "url": {{ site.BaseURL | jsonify | safeJS }},
-    "description": {{ (site.Params.description | default site.Title) | jsonify | safeHTMLAttr }},
+    "description": {{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},
     "logo": {
       "@type": "ImageObject",
       "url": {{ $logoURL | jsonify | safeJS }},
@@ -65,7 +66,7 @@
     "url": {{ site.BaseURL | jsonify | safeJS }},
     "potentialAction": {
       "@type": "SearchAction",
-      "target": {{ printf "https://www.google.com/search?q={search_term_string}&sitesearch=%s" $domain | jsonify | safeJS }},
+      "target": "https://www.google.com/search?q={search_term_string}&sitesearch=bestliriklagu.com",
       "query-input": "required name=search_term_string"
     }
   }
