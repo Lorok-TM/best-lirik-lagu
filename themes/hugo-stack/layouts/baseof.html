@@ -1,24 +1,84 @@
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Locale }}">
 <head>
+
 {{- partial "head/head.html" . -}}
 {{- block "head" . -}}{{- end -}}
 
-{{$ytID := ""}}
-{{$match := findRE `<div class="youtube-player" data-id="([^"]+)"` .RawContent 1}}
-{{if $match}}
-{{$ytID = index $match 0 | replaceRE `<div class="youtube-player" data-id="([^"]+)"` "$1"}}
-{{end}}
+<link rel="manifest" href="https://bestliriklagu.com/manifest.json">
+<link rel="shortcut icon" href="https://bestliriklagu.com/favicon.ico" type="image/x-icon">
+<link rel="icon" href="https://bestliriklagu.com/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://bestliriklagu.com/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Best Lirik Lagu">
+<meta name="application-name" content="Best Lirik Lagu">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="google-site-verification" content="B9xXXvQ4m6ff-vRRu7GCOGIXRpMnv6ivfIX3RUuk-9c">
+
+{{- if .IsHome -}}
+{{- $domain := (urls.Parse site.BaseURL).Host -}}
+{{- $logoPath := site.Params.logo | default "image/logo.png" -}}
+{{- $logoURL := $logoPath | absURL -}}
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "Bestliriklagu.com",
+    "url": {{ site.BaseURL | jsonify }},
+    "description": {{ (site.Params.description | default site.Title) | jsonify }},
+    "logo": {
+      "@type": "ImageObject",
+      "url": {{ $logoURL | jsonify }},
+      "width": 512,
+      "height": 512
+    },
+    "sameAs": [
+			"https://www.facebook.com/bestliriklagu"
+    ],
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Kabupaten Pacitan, Jawa Timur, Indonesia"
+    },
+    "location": {
+      "@type": "Place",
+      "name": "Pacitan, Jawa Timur",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-8.1945",
+        "longitude": "111.1052"
+      }
+    },
+    "knowsAbout": [
+      {{- range $i, $tax := site.Taxonomies.categories -}}
+        {{- if $i }},{{ end }}{{ $tax.Page.Title | jsonify }}
+      {{- end -}}
+    ],
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Bestliriklagu",
+      "@id": "https://bestliriklagu.com/page/about"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Bestliriklagu.com",
+    "url": {{ site.BaseURL | jsonify }},
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {{ printf "https://www.google.com/search?q={search_term_string}&sitesearch=%s" $domain | jsonify }},
+      "query-input": "required name=search_term_string"
+    }
+  }
+]
+</script>
+{{- end -}}
 
 {{- if and .IsPage (strings.HasSuffix .RelPermalink "/author/katrok/") -}}
 {{- else if and .IsPage (ne .Section "page") -}}
 {{- $title := partialCached "data/title" . .RelPermalink -}}
 {{- $description := partialCached "data/description" . .RelPermalink -}}
-
-<meta property='og:image' content='{{if $ytID}}https://i.ytimg.com/vi_webp/{{$ytID}}/hqdefault.webp{{else}}https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp{{end}}'>
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{{if $ytID}}https://i.ytimg.com/vi_webp/{{$ytID}}/hqdefault.webp{{else}}https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp{{end}}">
-
 <script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -75,61 +135,8 @@
 	]
 }
 </script>
-
-{{- /* =====BLOGPOSTING DAN LAINNYA SEMBUNYIKAN DULU=====
-<script type="application/ld+json">{"@context": "http://schema.org","@graph":[{"@type":"WebPage","@id":{{ .Permalink | jsonify | safeJS }},"url":{{ .Permalink | jsonify | safeJS }},"name":{{ printf "Lirik Lagu %s" ($title | plainify | replaceRE "\n" " " | replaceRE "\r" " ") | safeHTMLAttr }},"isPartOf":{"@id":"https://bestliriklagu.com/#website"},"datePublished":{{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify | safeJS }},"description":{{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},"inLanguage":"id","potentialAction":[{"@type":"ReadAction","target":[{{ .Permalink | jsonify | safeJS }}]}]},{"@type":"WebSite","@id":"https://bestliriklagu.com/#website","url":"https://bestliriklagu.com/","name":"Best Lirik Lagu","description":"Gudang Lirik Lagu Indonesia","publisher":{"@id":"https://bestliriklagu.com/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://bestliriklagu.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"id"},{"@type":"Organization","@id":"https://bestliriklagu.com/#organization","name":"Bestliriklagu.com","url":"https://bestliriklagu.com/","logo":{"@type":"ImageObject","inLanguage":"id","@id":"https://bestliriklagu.com/#/schema/logo/image/","url":"https://bestliriklagu.com/image/logo.png","contentUrl":"https://bestliriklagu.com/image/logo.png","width":512,"height":512,"caption":"Bestliriklagu.com"},"image":{"@id":"https://bestliriklagu.com/#/schema/logo/image/"},"sameAs":["https://web.facebook.com/bestliriklagu"]}]}</script>
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":{{ printf "Lirik Lagu %s" ($title | plainify | replaceRE "\n" " " | replaceRE "\r" " ") | safeHTMLAttr }},"alternateName":{{ printf "Lirik %s" ($title | plainify | replaceRE "\n" " " | replaceRE "\r" " ") | safeHTMLAttr }},"url":{{ .Permalink | jsonify | safeJS }},"description":{{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }} }</script>
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicComposition","mainEntityOfPage":{"@type":"WebPage","@id":{{ .Permalink | jsonify | safeJS }} },"headline":{{ printf "Lirik Lagu %s" ($title | plainify | replaceRE "\n" " " | replaceRE "\r" " ") | safeHTMLAttr }},"name":{{ printf "Lirik Lagu %s" ($title | plainify | replaceRE "\n" " " | replaceRE "\r" " ") | safeHTMLAttr }},"url":{{ .Permalink | jsonify | safeJS }},"description":{{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},"Text":{{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},"image":{"@type":"ImageObject","url":"{{if $ytID}}https://i.ytimg.com/vi_webp/{{$ytID}}/hqdefault.webp{{else}}https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp{{end}}"},"publisher":{"@type":"Organization","name":"Best Lirik Lagu","logo":{"@type":"ImageObject","url":"https://bestliriklagu.com/image/logo.png","width":512,"height":512}},"author":{"@type":"Person","name":"bestliriklagu"}}</script>
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicRecording","byArtist":{"@context":"https://schema.org","@type":"MusicGroup","name":"Best Lirik Lagu","url":"https://bestliriklagu.com/"},"name":{{ printf "%s" ($title | plainify | replaceRE "\n" " " | replaceRE "\r" " ") | safeHTMLAttr }},"url":{{ .Permalink | jsonify | safeJS }} }</script>
-
-<script type='application/ld+json'>
- {
- "@context": "http://schema.org",
- "@type": "BlogPosting",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": {{ .Permalink | jsonify | safeJS }}
-    },
-    "headline": {{ printf "Lirik Lagu %s" ($title | plainify | replaceRE "\n" " " | replaceRE "\r" " ") | safeHTMLAttr }},
-    "description": {{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},
-    "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify | safeJS }},
-    "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify | safeJS }},         
-  "image": {
-    "@type": "ImageObject",
-    "url": "{{if $ytID}}https://i.ytimg.com/vi_webp/{{$ytID}}/hqdefault.webp{{else}}https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp{{end}}"
-  },        
-  "publisher": {
-    "@type": "Organization",
-    "name": "Best Lirik Lagu",
-    "url": "https://bestliriklagu.com/",
-    "logo": {
-    "@type": "ImageObject",
-    "url": "https://bestliriklagu.com/image/logo.png"
-    }
-  },
-  "author": {
-    "@type": "Person",
-    "name": "Katrok",
-    "url": "https://bestliriklagu.com/author/katrok/"
-    }
-  }
-</script>
-*/ -}}
-
 {{- end -}}
- 
-<link rel="manifest" href="https://bestliriklagu.com/manifest.json">
-<link rel="shortcut icon" href="https://bestliriklagu.com/favicon.ico" type="image/x-icon">
-<link rel="icon" href="https://bestliriklagu.com/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="https://bestliriklagu.com/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-title" content="Best Lirik Lagu">
-<meta name="application-name" content="Best Lirik Lagu">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#FFFFFF">
-<meta name="google-site-verification" content="B9xXXvQ4m6ff-vRRu7GCOGIXRpMnv6ivfIX3RUuk-9c">
+
 <style>
 
 {{- /* CSS GLOBAL */ -}}
