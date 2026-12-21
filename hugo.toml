@@ -1,6 +1,6 @@
 baseURL = "https://bestliriklagu.com"
 locale = "id"
-title = "Best Lirik Lagu"
+title = "Bestliriklagu.com"
 theme = "hugo-stack"
 disableHugoGeneratorInject = true
 
