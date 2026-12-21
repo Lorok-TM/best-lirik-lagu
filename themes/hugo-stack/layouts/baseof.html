@@ -115,9 +115,9 @@
 			},
 			"image": {
 				"@type": "ImageObject",
-				"url": "https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp",
-				"width": 1280,
-				"height": 720
+				"url": "https://bestliriklagu.com/image/bestliriklagu.jpg",
+				"width": 512,
+				"height": 512
 			},
 			"articleSection": "{{ range .Params.categories }}{{ . | urlize }}{{ end }}",
 			"mainEntity": {
@@ -265,6 +265,8 @@ html:has(#toggle:checked),body:has(#toggle:checked){overflow:hidden}
 @media (max-width:768px){.secondary{margin:0 auto 24px auto}}
 
 {{- if .IsPage -}}
+.post-img{max-width:25%;position:relative;float:right;margin:0 0 10px 10px}
+.post-img img{width:100%}
 .article-category a{background-color:hsl(234,60%,84%);color:hsl(234,60%,15%)}
 .navigation{margin:24px 0;padding:10px 0;border-top:1px solid var(--gray-2);border-bottom:1px solid var(--gray-2)}
 .nav-links{display:flex;justify-content:space-between;gap:1.5rem}
