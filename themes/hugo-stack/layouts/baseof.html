@@ -16,9 +16,6 @@
 <meta name="google-site-verification" content="B9xXXvQ4m6ff-vRRu7GCOGIXRpMnv6ivfIX3RUuk-9c">
 
 {{- if .IsHome -}}
-{{- $domain := (urls.Parse site.BaseURL).Host -}}
-{{- $logoPath := site.Params.logo | default "image/logo.png" -}}
-{{- $logoURL := $logoPath | absURL -}}
 {{- $description := partialCached "data/description" . .RelPermalink -}}
 <script type="application/ld+json">
 [
@@ -30,9 +27,9 @@
     "description": {{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ $logoURL | jsonify | safeJS }},
-      "width": 512,
-      "height": 512
+      "url": "https://bestliriklagu.com/image/Logo-Bestliriklagu.png",
+      "width": 267,
+      "height": 48
     },
     "sameAs": "https://www.facebook.com/bestliriklagu",
     "areaServed": {
@@ -108,9 +105,9 @@
 				"url": "https://bestliriklagu.com",
 				"logo": {
 					"@type": "ImageObject",
-					"url": "https://bestliriklagu.com/image/logo.png",
-					"width": 512,
-					"height": 512
+					"url": "https://bestliriklagu.com/image/Logo-Bestliriklagu.png",
+					"width": 267,
+					"height": 48
 				},
 				"sameAs": [
 					"https://www.facebook.com/bestliriklagu"
@@ -118,7 +115,9 @@
 			},
 			"image": {
 				"@type": "ImageObject",
-				"url": "https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp"
+				"url": "https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp",
+				"width": 1280,
+				"height": 720
 			},
 			"articleSection": "{{ range .Params.categories }}{{ . | urlize }}{{ end }}",
 			"mainEntity": {
