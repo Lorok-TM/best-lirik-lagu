@@ -50,7 +50,7 @@ function readDir(dir) {
             const ytImage = ytMatch ? "https://i.ytimg.com/vi_webp/" + ytMatch[1] + "/hqdefault.webp" : null;
 
             // 3. Prioritas: Gambar Frontmatter -> Gambar YouTube -> Gambar Cadangan
-            const imgUrl = data.image || ytImage || "https://bestliriklagu.com/image/gudang-lirik-lagu-indonesia.webp";
+            const imgUrl = data.image || ytImage || "https://bestliriklagu.com/image/bestliriklagu.jpg";
             
             urlsToNotify.push(permalink);
             xmlEntries += `<url>
