@@ -3,7 +3,7 @@ author: Katrok
 title: "Andai Kau Tahu - Jihan Sherlyn"
 date: 2026-12-20T19:55:00Z
 slug: andai-kau-tahu-jihan-sherlyn
-featured: true
+featured: false
 draft: false
 categories: 
   - "Indo"

@@ -3,7 +3,7 @@ author: Katrok
 title: "Kembali Kecil - Nuca"
 date: 2026-12-20T19:52:00Z
 slug: kembali-kecil-nuca
-featured: true
+featured: false
 draft: false
 categories: 
   - "Indo"
