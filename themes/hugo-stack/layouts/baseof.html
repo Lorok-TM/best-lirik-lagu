@@ -22,7 +22,7 @@
   {
     "@context": "https://schema.org",
     "@type": "NewsMediaOrganization",
-    "name": "Bestliriklagu.com",
+    "name": {{ site.Title | jsonify | safeHTMLAttr }},
     "url": {{ site.BaseURL | jsonify | safeJS }},
     "description": {{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},
     "logo": {
@@ -59,7 +59,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Bestliriklagu.com",
+    "name": {{ site.Title | jsonify | safeHTMLAttr }},
     "url": {{ site.BaseURL | jsonify | safeJS }},
     "potentialAction": {
       "@type": "SearchAction",
@@ -101,8 +101,8 @@
 			},
 			"publisher": {
 				"@type": "Organization",
-				"name": "Bestliriklagu.com",
-				"url": "https://bestliriklagu.com",
+				"name": {{ site.Title | jsonify | safeHTMLAttr }},
+				"url": {{ site.BaseURL | jsonify | safeJS }},
 				"logo": {
 					"@type": "ImageObject",
 					"url": "https://bestliriklagu.com/image/Logo-Bestliriklagu.png",
