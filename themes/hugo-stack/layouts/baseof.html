@@ -22,7 +22,7 @@
   {
     "@context": "https://schema.org",
     "@type": "NewsMediaOrganization",
-    "name": {{ site.Title | jsonify | safeHTMLAttr }},
+    "name": "{{ .Site.Title }}",
     "url": {{ site.BaseURL | jsonify | safeJS }},
     "description": {{ printf "%s" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }},
     "logo": {
@@ -59,7 +59,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": {{ site.Title | jsonify | safeHTMLAttr }},
+    "name": "{{ .Site.Title }}",
     "url": {{ site.BaseURL | jsonify | safeJS }},
     "potentialAction": {
       "@type": "SearchAction",
@@ -101,7 +101,7 @@
 			},
 			"publisher": {
 				"@type": "Organization",
-				"name": {{ site.Title | jsonify | safeHTMLAttr }},
+				"name": "{{ .Site.Title }}",
 				"url": {{ site.BaseURL | jsonify | safeJS }},
 				"logo": {
 					"@type": "ImageObject",
