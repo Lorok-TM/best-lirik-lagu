@@ -1,7 +1,7 @@
 ---
 author: Katrok
 title: "Suka Sama Kamu - Ajeng Febria"
-date: 2026-12-22T09:27:00Z
+date: 2026-12-21T09:27:00Z
 slug: suka-sama-kamu-ajeng-febria
 featured: false
 draft: false
