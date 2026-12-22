@@ -3,7 +3,7 @@ author: Katrok
 title: "Abadi Saklawase - LAVORA feat. Ervinsof"
 date: 2026-12-20T19:50:00Z
 slug: abadi-saklawase-lavora-feat-ervinsof
-featured: false
+featured: true
 draft: false
 categories: 
   - "Jawa"
