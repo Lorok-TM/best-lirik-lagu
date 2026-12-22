@@ -23,17 +23,17 @@
 {{- $title := partial "data/title" . -}}
 <title>
 {{- if .IsHome -}}
-Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap
+{{ .Site.Title }} - Gudang Lyrics Terbaru dan Terlengkap
 {{- else if and .IsPage (strings.HasSuffix .RelPermalink "/author/katrok/") -}}
 Author Name: {{ $title }} - {{ .Site.Title }}
 {{- else if eq .Layout "archives" -}}
-{{ $title }} - {{ .Site.Title }} 
+{{ $title }} - {{ .Site.Title }}
 {{- else if and .IsPage (ne .Section "page") -}}
 Lirik Lagu {{ $title }}
 {{- else if and .IsPage (eq .Section "page") -}}
 Page {{ $title }} - {{ .Site.Title }}
 {{- else if eq .Kind "term" -}}
-Kumpulan Lirik Lagu {{ $title }} - Bestliriklagu.com
+Kumpulan Lirik Lagu {{ $title }} - {{ .Site.Title }}
 {{- else -}}
 List {{ $title }} - {{ .Site.Title }}
 {{- end -}}
@@ -41,7 +41,7 @@ List {{ $title }} - {{ .Site.Title }}
 
 {{- $description := partialCached "data/description" . .RelPermalink -}}
 {{- if eq .Kind "term" -}}
-<meta name="description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di Bestliriklagu.com, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title | safeHTMLAttr }}>
+<meta name="description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di %s, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title .Site.Title | safeHTMLAttr }}>
 {{- else -}}
 <meta name="description" {{ printf "content=\"%s\"" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }}>
 {{- end -}}

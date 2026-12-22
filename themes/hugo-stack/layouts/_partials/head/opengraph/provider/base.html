@@ -2,7 +2,7 @@
 {{- $description := partialCached "data/description" . .RelPermalink -}}
 
 {{- if .IsHome -}}
-<meta property="og:title" content="Bestliriklagu.com - Gudang Lyrics Terbaru dan Terlengkap">
+<meta property="og:title" content={{ printf "%s - Gudang Lyrics Terbaru dan Terlengkap" .Site.Title | safeHTMLAttr }}>
 {{- else if and .IsPage (strings.HasSuffix .RelPermalink "/author/katrok/") -}}
 <meta property="og:title" {{ printf "content=\"Author Name: %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if eq .Layout "archives" -}}
@@ -12,7 +12,7 @@
 {{- else if eq .Kind "taxonomy" -}}
 <meta property="og:title" {{ printf "content=\"List %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if eq .Kind "term" -}}
-<meta property="og:title" {{ printf "content=\"Kumpulan Lirik Lagu %s - Bestliriklagu.com\"" $title | safeHTMLAttr }}>
+<meta property="og:title" {{ printf "content=\"Kumpulan Lirik Lagu %s - %s\""  $title .Site.Title | safeHTMLAttr }}>
 {{- else if not .Page.IsPage -}}
 <meta property="og:title" {{ printf "content=\"List %s - %s\"" $title .Site.Title | safeHTMLAttr }}>
 {{- else if .Page.IsPage -}}
@@ -24,7 +24,7 @@
 {{- end -}}
 
 {{- if eq .Kind "term" -}}
-<meta property="og:description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di Bestliriklagu.com, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title | safeHTMLAttr }}>
+<meta property="og:description" content={{ printf "Kumpulan Lirik Lagu %s lengkap di %s, mulai dari lagu lagu terbaru hingga yang lama. Untuk selengkapnya kunjungi disini." $title .Site.Title | safeHTMLAttr }}>
 {{- else -}}
 <meta property="og:description" {{ printf "content=\"%s\"" ($description | plainify | replaceRE "\n" " " | replaceRE "\r" " " | truncate 155 "...") | safeHTMLAttr }}>
 {{- end -}}
