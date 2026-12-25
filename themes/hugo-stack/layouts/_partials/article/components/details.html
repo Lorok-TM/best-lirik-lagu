@@ -38,7 +38,8 @@
     
 {{- if or $showTime $showTranslations $showTags -}}
 <div class="post-info">
-<span class="author-info">Katrok</span> / {{ if $showTime -}}
+<span class="author-info">Katrok</span>
+{{- if $showTime -}}
 <span class="time-info">
 {{- if $showDate -}}
 {{- $Page.Date | time.Format $Page.Site.Params.dateFormat.published -}}

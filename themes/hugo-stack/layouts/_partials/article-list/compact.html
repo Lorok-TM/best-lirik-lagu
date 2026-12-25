@@ -32,7 +32,9 @@ Lirik Lagu {{ .Title }}
 
 <div class="post-info">
 {{- if .Params.categories -}}
-{{- range .Params.categories -}}<span class="label-info">{{ . }}</span> / {{ end -}}
+{{- range .Params.categories -}}
+<span class="label-info">{{ . }}</span>
+{{ end -}}
 {{- end -}}
 <span class="time-info">{{- .Date | time.Format .Site.Params.dateFormat.published -}}</span>
 </div>
