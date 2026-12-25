@@ -34,7 +34,7 @@ Lirik Lagu {{ .Title }}
 {{- if .Params.categories -}}
 {{- range .Params.categories -}}
 <span class="label-info">{{ . }}</span>
-{{ end -}}
+{{- end -}}
 {{- end -}}
 <span class="time-info">{{- .Date | time.Format .Site.Params.dateFormat.published -}}</span>
 </div>
