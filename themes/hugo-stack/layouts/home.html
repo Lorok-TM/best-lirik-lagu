@@ -19,7 +19,8 @@
 </div>
 <div class="post-info">
 {{- if .Params.categories -}}
-{{- range .Params.categories -}}<span class="label-info">{{ . }}</span> / {{ end -}}
+{{- range .Params.categories -}}<span class="label-info">{{ . }}</span>
+{{- end -}}
 {{- end -}}
 <span class="time-info">{{ .Date.Format "02 Jan 2006" }}</span>
 </div>
@@ -45,7 +46,8 @@
 </div>
 <div class="post-info">
 {{- if .Params.categories -}}
-{{- range .Params.categories -}}<span class="label-info">{{ . }}</span> / {{ end -}}
+{{- range .Params.categories -}}<span class="label-info">{{ . }}</span>
+{{- end -}}
 {{- end -}}
 <span class="time-info">{{ .Date.Format "02 Jan 2006" }}</span>
 </div>
@@ -63,7 +65,8 @@
 </div>
 <div class="post-info">
 {{- if .Params.categories -}}
-{{- range .Params.categories -}}<span class="label-info">{{ . }}</span> / {{ end -}}
+{{- range .Params.categories -}}<span class="label-info">{{ . }}</span>
+{{- end -}}
 {{- end -}}
 <span class="time-info">{{ .Date.Format "02 Jan 2006" }}</span>
 </div>
