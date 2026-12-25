@@ -3,7 +3,7 @@ author: Katrok
 title: "CLBK - Jihan Sherlyn"
 date: 2026-12-22T15:35:00Z
 slug: clbk-jihan-sherlyn
-featured: false
+featured: true
 draft: false
 categories: 
   - "Indo"

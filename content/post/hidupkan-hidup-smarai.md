@@ -3,7 +3,7 @@ author: Katrok
 title: "Hidupkan Hidup - Smarai"
 date: 2026-12-23T20:44:00Z
 slug: hidupkan-hidup-smarai
-featured: false
+featured: true
 draft: false
 categories: 
   - "Indo"
