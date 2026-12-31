@@ -3,7 +3,7 @@ author: Katrok
 title: "Cinta Kandas Di Timur - Etgard Kalengke ft Ayu Siramba"
 date: 2026-12-30T09:34:00Z
 slug: cinta-kandas-di-timur-etgard-kalengke-ft-ayu-siramba
-featured: false
+featured: true
 draft: false
 categories: 
   - "Timur"

@@ -3,7 +3,7 @@ author: Katrok
 title: "Matur Suwun Gusti - Indra Bendot"
 date: 2026-12-30T10:26:00Z
 slug: matur-suwun-gusti-indra-bendot
-featured: false
+featured: true
 draft: false
 categories: 
   - "Jawa"
